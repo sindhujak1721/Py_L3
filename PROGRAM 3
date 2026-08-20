@@ -1,0 +1,12 @@
+def check_sum():
+    n = int(input("Enter a number: "))
+    sum = 0
+    while n > 0:
+        digit = n % 10
+        sum = sum + digit
+        n = n // 10
+    if sum == 14:
+        print("Sum of Digits is 14")
+    else:
+        print("Sum of Digits is not 14")
+check_sum()

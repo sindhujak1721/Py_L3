@@ -1,0 +1,11 @@
+def check_ascending():
+    n = int(input("Enter a number: "))
+    while n >= 10:
+        last = n % 10
+        second_last = (n // 10) % 10
+        if second_last >= last:
+            print("No")
+            return
+        n = n // 10
+    print("Yes")
+check_ascending()
